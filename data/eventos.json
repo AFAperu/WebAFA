@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T09:45:15.878Z",
+  "lastUpdated": "2026-11-30T15:51:10.935Z",
   "count": 84,
   "eventos": [
     {
@@ -744,20 +744,6 @@
       "status": ""
     },
     {
-      "id": "recQGj6i6JlBTiLJ4",
-      "nombre": "Club de lectura 2º de Primaria",
-      "fecha": "2026-12-01",
-      "fechaFin": "2026-11-15",
-      "hora": "17:00",
-      "horaFin": "",
-      "lugar": "",
-      "dondePublicar": [
-        "Web"
-      ],
-      "descripcion": "",
-      "status": ""
-    },
-    {
       "id": "recd1i3H9I5nkXz3n",
       "nombre": "♻️ Recogida de ropa, juguetes y otros objetos",
       "fecha": "2026-12-01",
@@ -855,6 +841,20 @@
         "Email socios y no socios"
       ],
       "descripcion": "Tenemos reservadas 500 entradas para el Price el 12 de diciembre a las 17:00. Si compramos en grupo, el precio es más barato: Preferente A y B, filas 1 a 8 a 13€, filas 9 a 11 a 11€, con un 50% de descuento. No compres por tu cuenta si quieres aprovechar la oferta.",
+      "status": ""
+    },
+    {
+      "id": "recQGj6i6JlBTiLJ4",
+      "nombre": "Club de lectura 2º de Primaria",
+      "fecha": "2026-12-15",
+      "fechaFin": "",
+      "hora": "17:00",
+      "horaFin": "",
+      "lugar": "",
+      "dondePublicar": [
+        "Web"
+      ],
+      "descripcion": "",
       "status": ""
     },
     {
