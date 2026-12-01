@@ -55,7 +55,7 @@ const DRY_RUN = process.env.DRY_RUN === 'true';
 
 const EVENTOS_TABLE = 'Eventos colegio Perú';
 const AIRTABLE_API = 'https://api.airtable.com/v0';
-const CALENDAR_URL = 'https://afaceipperu.org/calendario';
+const CALENDAR_URL = 'https://afaperu.com/calendario/';
 
 /** Columns of the archive table. */
 const A_MESSAGE = 'Mensaje';
@@ -679,7 +679,7 @@ function buildBody(monthKey, recap, upcoming, links) {
     parts.push(upcoming.join('\n'));
   }
 
-  parts.push(`Calendario completo en [afaceipperu.org/calendario](${CALENDAR_URL}).`);
+  parts.push(`Calendario completo en [afaperu.com/calendario](${CALENDAR_URL}).`);
   parts.push('¿Te apetece echar una mano en alguna? Responde a este correo y te contamos.');
 
   return parts.join('\n\n');
