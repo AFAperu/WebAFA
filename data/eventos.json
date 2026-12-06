@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T08:15:47.704Z",
+  "lastUpdated": "2026-12-06T08:15:42.230Z",
   "count": 84,
   "eventos": [
     {
@@ -819,9 +819,9 @@
       "nombre": "Concierto profesores por la pública",
       "fecha": "2026-12-11",
       "fechaFin": "",
-      "hora": "",
+      "hora": "18:00",
       "horaFin": "",
-      "lugar": "",
+      "lugar": "La Tropikana",
       "dondePublicar": [
         "Web"
       ],
