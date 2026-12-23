@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-22T08:15:55.175Z",
-  "count": 84,
+  "lastUpdated": "2026-12-23T08:16:02.617Z",
+  "count": 85,
   "eventos": [
     {
       "id": "recKBl38AGlqlcaOq",
@@ -921,6 +921,20 @@
       "fechaFin": "",
       "hora": "17:00",
       "horaFin": "",
+      "lugar": "",
+      "dondePublicar": [
+        "Web"
+      ],
+      "descripcion": "",
+      "status": ""
+    },
+    {
+      "id": "recHY6qv7fVZuXzhE",
+      "nombre": "Club de lectura Infantil",
+      "fecha": "2027-01-21",
+      "fechaFin": "2026-12-21",
+      "hora": "17:15",
+      "horaFin": "18:00",
       "lugar": "",
       "dondePublicar": [
         "Web"
